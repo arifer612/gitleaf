@@ -1939,7 +1939,6 @@ pub async fn compile(
                     "-file-line-error",
                     "-synctex=1",
                     &outarg,
-                    "--",
                     &main,
                 ],
             )
